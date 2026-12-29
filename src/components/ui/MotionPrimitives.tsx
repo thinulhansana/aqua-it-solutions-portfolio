@@ -269,13 +269,13 @@ export function TiltSpotlightCard({
         ref={cardRef}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
-        style={prefersReducedMotion ? undefined : { rotateX, rotateY, transformStyle: "preserve-3d" }}
-        className={`group relative overflow-hidden h-full ${sheen ? "sheen-hover" : ""} ${className}`}
         style={{
           background: "var(--color-surface)",
           border: "1px solid var(--color-border)",
           borderRadius: "var(--radius-xl)",
+          ...(prefersReducedMotion ? {} : { rotateX, rotateY, transformStyle: "preserve-3d" }),
         }}
+        className={`group relative overflow-hidden h-full ${sheen ? "sheen-hover" : ""} ${className}`}
       >
         <div
           className="pointer-events-none absolute -inset-px opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[inherit] z-0"
