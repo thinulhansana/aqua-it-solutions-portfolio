@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Aqua PC Solutions | Custom Gaming Rigs, PC Parts & Repairs in Sri Lanka",
+  title: "Aqua IT Solutions — Premium Web Design, E-Commerce & 3D Studio",
   description:
-    "Explore certified Grade-A PC hardware, custom liquid-cooled gaming rigs, and micro-precision diagnostic & repair services in Sri Lanka by Aqua PC Solutions.",
+    "Aqua IT Solutions is an independent Sri Lankan web studio crafting bespoke Next.js websites, e-commerce storefronts and interactive 3D WebGL experiences that make brands unmistakable.",
   path: "/",
 });
 
